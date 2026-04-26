@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+*.log
+memory/journal.db
+.DS_Store
+.idea/
+.vscode/
+*.lnk
